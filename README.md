@@ -34,6 +34,8 @@ ai-lab/
 
 ```bash
 pip install torch numpy requests beautifulsoup4 openai
+# 或者是python3
+python3 -m pip install torch torchvision torchaudio
 ```
 
 ---
@@ -41,6 +43,7 @@ pip install torch numpy requests beautifulsoup4 openai
 ## 快速開始
 
 在專案根目錄下，依序執行各實驗腳本：
+(註: 若系統為python3則以下所有python指令皆必須改為python3改為)
 
 ```bash
 # 實驗 1：RNN 系列
